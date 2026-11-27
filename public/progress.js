@@ -119,6 +119,11 @@
         status: "idea"
     },
     {
+        title: "favroites map",
+        description: "i want a cuter name for it lol but a collection of my favorite places!! in the world!!!",
+        status: "idea"
+    },
+    {
         title: "accessibility",
         description: "My site should be accessible eventually! Important",
         status: "idea"
@@ -191,6 +196,11 @@
     {
         title: "point + click life list!",
         description: "I really want to have more interactive immersive pages!",
+        status: "idea"
+    },
+    {
+        title: "favorite places",
+        description: "a map of my favorite places!",
         status: "idea"
     }
  ];

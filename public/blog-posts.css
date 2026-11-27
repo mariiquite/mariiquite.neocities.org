@@ -1,0 +1,93 @@
+body{
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    grid-template-rows: 100%;
+    grid-template-areas: "left letter right";
+
+    gap: 10px;
+    margin:0px;
+
+    background-color: #eeeebb;
+    color: grey;
+
+    #letter{
+        height: fit-content;
+    }
+
+    #left-bar{
+        position: sticky;
+        top: 25px;
+    }
+    #right-bar{
+        position: sticky;
+        top: 25px;
+    }
+}
+
+@media screen and (max-width: 1365px) {
+  body {
+  grid-template-columns: 25% 75%;
+  grid-template-rows: auto;
+  grid-template-areas: "left letter"
+                        "left right";
+  }
+
+    #left-bar{
+        position: sticky;
+        top: 25px;
+    }
+
+}
+
+@media screen and (max-width: 1100px) {
+  body {
+  grid-template-columns: 1fr;
+  grid-template-rows: auto;
+  grid-template-areas: "letter"
+                       "left"
+                       "right";
+  }
+}
+
+#left-bar{
+    grid-area: left;
+    padding: 20px;
+    margin: 10px;
+
+    overflow-y: scroll;
+
+    border: solid;
+    border-color: var(--two);
+}
+
+#right-bar{
+    grid-area: right;
+    padding: 20px;
+    margin: 10px;
+
+    text-align: right;
+    overflow-y: scroll;
+
+    border: solid;
+    border-color: var(--two);
+}
+
+#letter{
+    grid-area: letter;
+    padding: 20px;
+
+    background-color: #dad5c9;
+    border: solid;
+    border-color: var(--one);
+}
+
+#music-player{
+    position: fixed;
+    background-color: rgba(3, 3, 3, 0.441);
+    bottom: 25px;
+    left: 25px;
+}
+
+a{
+    color: rgb(0, 188, 188);
+}

@@ -12,9 +12,7 @@ so figure that out too lol
 
 why does theme take forever to load in...... check on that
 
-I would like webrings to maybe fit multiple on a row
-when the right bar has the full vp width? mayhaps?
-
+I NEED to update my font so I can have bold and stuff !!!!!
 the rest of the textile themes....
 
 better galleries. like gothichermaphrodite's....
@@ -25,8 +23,14 @@ skip links
 keyboard navs
 motion reduction
 
+u gotta figure out how you want your tabs to wrap 
+for mobile and for having more tabs lol
+
+MUSIC:
+rename music.js to music-player.js so that you 
+can have a music.j which you can add to any page
+that will have a function that you can trigger with 
+any button click which will just play a song once.
+maybe include a queue? also how to keep music across pages...
+
 FIXES=====================
-added playlists
-added dogonline webring!
-no pfp
-textiles.... and new themes! only fall so far lol
