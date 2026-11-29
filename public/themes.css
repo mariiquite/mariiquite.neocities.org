@@ -227,7 +227,9 @@ html[data-theme="fall-dark"] { /* fix names */
 }
 
 html[data-theme="winter"] {
-    --bgimg: url();
+    --bg-img: url(./assets/img/background/winter.jpg);
+    --bg-size: contain;
+
     --grey: #f1f5f7;
     --blue: #a9e1f0;
     --green: #98a674;
@@ -255,12 +257,14 @@ html[data-theme="winter"] {
 }
 
 html[data-theme="winter-dark"] {
-    --bgimg: url();
-    --d-purple: #330066;
-    --purple: #382092; 
-    --blue: #027bcb; 
-    --d-mint: #cc4cff; 
-    --mint: #01efac; 
+    --bg-img: url(./assets/img/background/winter-dark.jpg);
+    --bg-size: contain;
+
+    --d-purple: #1a1a1a;
+    --purple: #3744bc; 
+    --blue: #854cc2; 
+    --d-mint: #dfdbbf; 
+    --mint: #00d9ff; 
     
     --primary: var(--d-purple);
     --main: var(--purple);
